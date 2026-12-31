@@ -54,16 +54,16 @@ class Fighter extends Model
 
     public function fightsAsFighterOne(): HasMany
     {
-        return $this->hasMany(Fight::class, 'fighter_one_id');
+        return $this->hasMany(Fighter::class, 'fighter_one_id');
     }
 
     public function fightsAsFighterTwo(): HasMany
     {
-        return $this->hasMany(Fight::class, 'fighter_two_id');
+        return $this->hasMany(Fighter::class, 'fighter_two_id');
     }
 
     public function wonFights(): HasMany
     {
-        return $this->hasMany(Fight::class, 'winner_id');
+        return $this->hasMany(Fighter::class, 'winner_id');
     }
 }
